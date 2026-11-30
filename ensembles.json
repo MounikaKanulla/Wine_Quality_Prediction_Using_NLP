@@ -1,0 +1,90 @@
+{
+  "HYBRID|stack_nnls": {
+    "pool": "HYBRID",
+    "models": [
+      "ridge_char",
+      "ridge_wc",
+      "dl_mlp_word",
+      "dl_mlp_word_wide",
+      "dl_mlp_char",
+      "dl_mlp_svd"
+    ],
+    "weights": [
+      0.04080895625387675,
+      0.18804086282396004,
+      0.08601448864636871,
+      0.18535586017305675,
+      0.38767369932347906,
+      0.14604723617735582
+    ],
+    "intercept": -3.038650628702527
+  },
+  "HYBRID|GA_cal_lam0.05": {
+    "pool": "HYBRID",
+    "models": [
+      "ridge_wc",
+      "dl_mlp_word",
+      "dl_mlp_word_wide",
+      "dl_mlp_char",
+      "dl_mlp_svd"
+    ],
+    "weights": [
+      0.22641226235999093,
+      0.07805285816208743,
+      0.18076295791290473,
+      0.39920177885204944,
+      0.1480377381830729
+    ],
+    "intercept": -2.90864227278216
+  },
+  "HYBRID|equal_cal": {
+    "pool": "HYBRID",
+    "models": [
+      "ridge_word_a05",
+      "ridge_word_a2",
+      "ridge_char",
+      "ridge_wc",
+      "linsvr_word",
+      "sgd_enet_word",
+      "hgb_svd",
+      "dl_mlp_word",
+      "dl_mlp_word_wide",
+      "dl_mlp_char",
+      "dl_mlp_svd"
+    ],
+    "weights": [
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624,
+      0.09631927841647624
+    ],
+    "intercept": -5.301819478573165
+  },
+  "HYBRID|GA_cal_lam0.0": {
+    "pool": "HYBRID",
+    "models": [
+      "ridge_char",
+      "ridge_wc",
+      "dl_mlp_word",
+      "dl_mlp_word_wide",
+      "dl_mlp_char",
+      "dl_mlp_svd"
+    ],
+    "weights": [
+      0.04680751636503091,
+      0.18493326120334755,
+      0.08871089966048352,
+      0.18269128724348607,
+      0.3863175399156458,
+      0.14449471134160374
+    ],
+    "intercept": -3.0397481208601107
+  }
+}

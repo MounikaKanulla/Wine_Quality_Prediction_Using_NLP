@@ -1,0 +1,10 @@
+{
+  "featured": [
+    "HYBRID|stack_nnls",
+    "HYBRID|GA_cal_lam0.05",
+    "HYBRID|equal_cal",
+    "HYBRID|GA_cal_lam0.0"
+  ],
+  "baseline": "HYBRID|stack_nnls",
+  "ga": "HYBRID|GA_cal_lam0.05"
+}
